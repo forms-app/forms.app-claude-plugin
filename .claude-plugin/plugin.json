@@ -11,7 +11,7 @@
   "repository": "https://github.com/forms-app/forms.app-claude-plugin",
   "license": "MIT",
   "keywords": ["forms", "surveys", "quizzes", "responses", "analytics", "form-builder"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://forms.app/en/contact-us",
   "privacyPolicyUrl": "https://forms.app/en/privacy-policy",
   "termsOfServiceUrl": "https://forms.app/en/terms",
