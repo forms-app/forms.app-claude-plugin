@@ -13,7 +13,8 @@ Create any online form from a conversation with Claude, collect unlimited respon
 
 ## Getting started
 
-Connect **forms.app** from the plugin's **Connectors** tab. You sign in to your forms.app account on forms.app's own sign-in page. If you don't have an account yet, you can create one there for free. Then ask Claude to create or analyze a form.
+1. Open the plugin's **Connectors** tab and connect **forms.app**. You'll sign in to your forms.app account on forms.app's own sign-in page. If you don't have an account yet, you can create one there for free.
+2. Ask Claude to create or analyze a form.
 
 ## What's included
 
