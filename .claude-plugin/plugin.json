@@ -14,6 +14,5 @@
   "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://forms.app/en/contact-us",
   "privacyPolicyUrl": "https://forms.app/en/privacy-policy",
-  "termsOfServiceUrl": "https://forms.app/en/terms",
-  "documentationUrl": "https://forms.app/en/help-center/how-to-install-formsapp-mcp"
+  "termsOfServiceUrl": "https://forms.app/en/terms"
 }
