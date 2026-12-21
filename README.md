@@ -13,9 +13,8 @@ Create any online form from a conversation with Claude, collect unlimited respon
 
 ## Getting started
 
-1. Install the plugin.
-2. Open the plugin's **Connectors** tab and connect **forms.app**. You'll sign in to your forms.app account on forms.app's own sign-in page. If you don't have an account yet, you can create one there for free.
-3. Ask Claude to create or analyze a form.
+1. Open the plugin's **Connectors** tab and connect **forms.app**. You'll sign in to your forms.app account on forms.app's own sign-in page. If you don't have an account yet, you can create one there for free.
+2. Ask Claude to create or analyze a form.
 
 ## What's included
 
@@ -33,6 +32,7 @@ Besides reading your forms, responses, and statistics, the connector's tools can
 - **Change access:** change who can fill in a form, for example with a password, response limits, or privacy settings.
 - **Send:** turn on or change email notifications that forms.app sends when someone submits a form.
 - **Delete:** set data retention rules that automatically delete submissions after a period.
+- **Workflows:** create and edit workflows that run after each submission, including removing or disconnecting their steps. Once a workflow is published in forms.app, its steps can send email and pass submission data to other services.
 
 The connector has no payment tools.
 
