@@ -14,22 +14,27 @@ Create any online form from a conversation with Claude, collect unlimited respon
 ## Getting started
 
 1. Install the plugin.
-2. Open the plugin's **Connectors** tab and connect **forms.app**. You'll sign in to your forms.app account through forms.app's own OAuth page. If you don't have an account yet, you can create one there for free.
+2. Open the plugin's **Connectors** tab and connect **forms.app**. You'll sign in to your forms.app account on forms.app's own sign-in page. If you don't have an account yet, you can create one there for free.
 3. Ask Claude to create or analyze a form.
-
-In Claude Code, install the plugin and then run `/mcp` to sign in:
-
-```
-/plugin marketplace add forms-app/forms.app-claude-plugin
-/plugin install forms-app@forms-app-plugins
-```
 
 ## What's included
 
 | Component | Purpose |
 | --- | --- |
-| `forms-app` connector (`.mcp.json`) | The remote forms.app MCP server at `https://api.forms.app/mcp` |
-| `forms-app` skill | Instructions for creating, editing, previewing, and analyzing forms with the connector's tools |
+| forms.app connector | The remote forms.app server at [api.forms.app/mcp](https://api.forms.app/mcp) |
+| forms-app skill | Instructions for creating, editing, previewing, and analyzing forms with the connector's tools |
+
+## What the connector's tools can do
+
+Besides reading your forms, responses, and statistics, the connector's tools can make changes to your forms.app account:
+
+- **Create and change:** create new forms, copy public forms.app forms into your account, and edit questions, logic, design, and settings.
+- **Publish:** make a form live or take it offline, and set when it opens and closes. A published form can be reached by anyone with its link.
+- **Change access:** change who can fill in a form, for example with a password, response limits, or privacy settings.
+- **Send:** turn on or change email notifications that forms.app sends when someone submits a form.
+- **Delete:** set data retention rules that automatically delete submissions after a period.
+
+The connector has no payment tools.
 
 ## Data and privacy
 
