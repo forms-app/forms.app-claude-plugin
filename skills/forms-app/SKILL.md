@@ -1,6 +1,6 @@
 ---
 name: forms-app
-description: Build, edit, publish, and analyze online forms, surveys, quizzes, registrations, and order forms with forms.app. Use when the user wants to create a form or survey, change questions or options on an existing form, preview or share a form, read submissions, or understand a form's statistics and drop-off.
+description: Build, edit, publish, and analyze online forms, surveys, quizzes, registrations, and order forms with forms.app. Use when the user wants to create a form or survey, change questions or settings on an existing form, preview or share a form, read submissions, or understand a form's statistics and drop-off.
 ---
 
 # forms.app
@@ -10,7 +10,7 @@ Use the forms.app connector's tools for every action on the user's forms. Never 
 ## Create a form
 
 1. Work out the form's purpose, audience, and the information it must collect. If the request is a short description, such as "an RSVP form for a team dinner", don't ask follow-up questions. Choose sensible questions yourself.
-2. For each question type you plan to use beyond plain text, call `field_describe_type` first so the question options you send are valid.
+2. For each question type you plan to use beyond plain text, call `field_describe_type` first so the settings you send are valid.
 3. Call `form_create` with a clear title, a lowercase hyphenated `url` slug, and the questions. Write real options that fit the topic, never placeholders such as "Option 1".
 4. Reply with the form's title, its public link, and its edit link. Then offer to preview it with `form_show`.
 
@@ -19,11 +19,11 @@ To copy a public forms.app form the user links to, use `form_import_from_formsap
 ## Edit a form
 
 - Call `form_get` to read the current questions and their `_id` values before changing anything.
-- To change a single question, use `form_update_question`. To change the title, slug, several questions, or a form-level block, use `form_update`.
+- To change a single question, use `form_update_question`. To change the title, slug, several questions, or a setting block, use `form_update`.
 - Array fields such as options replace the saved list. Send the complete list and keep each existing option's `_id`.
-- Before you send a form-level block such as `designSettings`, `conditions`, `calculator`, or `thankYouPages`, call `form_describe_setting` for that block.
+- Before you send a form-level setting such as `designSettings`, `conditions`, `calculator`, or `thankYouPages`, call `form_describe_setting` for that block.
 - For publishing, availability, language, privacy, branding, notifications, tracking, and data retention, use the matching `form_set_*` or `form_update_*` tool.
-- For images, videos, or icons, find candidates with `media_search`, then apply the chosen one through a question's `media` field.
+- For images, videos, or icons, find candidates with `media_search`, then apply the chosen one through a question's `media` settings.
 
 ## Show forms in the conversation
 
