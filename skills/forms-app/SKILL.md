@@ -28,7 +28,7 @@ To copy a public forms.app form the user links to, use `form_import_from_formsap
 ## Show forms in the conversation
 
 - `form_show` displays a live, interactive preview of a published form. If the form isn't active, tell the user to publish it with `form_set_active` or share the edit link instead.
-- Call `form_show` without a form ID to open a browsable list of the user's forms when they want to pick one.
+- `form_open_library` opens a browsable list of the user's forms when they want to pick one.
 - Use these for viewing only. Make every change through the update tools.
 
 ## Analyze responses
